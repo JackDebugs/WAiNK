@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<!-- Blokada na poziomie przeglądarki: strona może tylko POBRAĆ model AI z Hugging Face. Nic innego nie wyjdzie w sieć. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval' blob:; worker-src 'self' blob:; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data:; media-src 'self' blob:; connect-src 'self' blob: data: https://huggingface.co https://*.huggingface.co https://*.hf.co; form-action 'none'; base-uri 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#111214">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Łowca aut">
+<title>Łowca aut</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="styl.css">
+</head>
+<body>
+<main id="scan" class="view on">
+  <video id="cam" playsinline muted autoplay></video>
+  <canvas id="still" hidden></canvas>
+  <div id="hud" aria-hidden="true"><div id="box" hidden><i></i><i></i><i></i><i></i><b></b><span id="line"></span></div></div>
+  <div id="intro">
+    <h1>Łowca aut</h1>
+    <p id="introTxt">Wyceluj w auto, zeskanuj i dodaj je do garażu. Zdjęcia zostają na tym urządzeniu.</p>
+    <button id="camBtn" class="main">Włącz kamerę</button>
+  </div>
+  <div id="status" role="status"><span></span><div><i></i></div></div>
+  <div id="shoot">
+    <label class="sq" title="Wczytaj zdjęcie"><input type="file" id="file" accept="image/*"><svg viewBox="0 0 24 24"><path d="M4 5h16v14H4zM4 16l5-5 4 4 3-3 4 4M15.5 9h.01"/></svg><span>Zdjęcie</span></label>
+    <button id="snap" disabled>Skanuj</button>
+    <button class="sq" id="torch" hidden><svg viewBox="0 0 24 24"><path d="M13 2L5 14h6l-1 8 8-12h-6z"/></svg><span>Lampa</span></button>
+  </div>
+</main>
+
+<main id="garage" class="view">
+  <header><h2>Garaż</h2><p id="gSum"></p><div class="bar"><i id="lvl"></i></div></header>
+  <div class="filters"><select id="fRar" aria-label="Rzadkość"><option value="0">Każda rzadkość</option></select><select id="fSort" aria-label="Kolejność"><option value="new">Najnowsze</option><option value="rar">Najrzadsze</option><option value="az">Alfabetycznie</option><option value="hp">Najmocniejsze</option></select><button id="missing" aria-pressed="false">Brakujące</button></div>
+  <div id="grid"></div>
+  <footer><button id="exp">Zapisz kopię</button><label class="btn">Wczytaj kopię<input type="file" id="imp" accept="application/json,.json"></label><button id="wipe">Usuń wszystko</button></footer>
+</main>
+
+<main id="quests" class="view">
+  <header><h2>Misje tygodnia</h2><p id="qEnd"></p></header>
+  <div id="qList"></div>
+</main>
+
+<nav><button data-v="scan" aria-current="page">Skaner</button><button data-v="garage">Garaż</button><button data-v="quests">Misje</button></nav>
+<dialog id="sheet" autofocus tabindex="-1"></dialog>
+<div id="toast" role="status"></div>
+<script type="module" src="app.js"></script>
+</body>
+</html>

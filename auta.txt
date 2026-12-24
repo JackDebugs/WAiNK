@@ -1,0 +1,357 @@
+# marka|model|lata|KM (typowo)|0-100 s (typowo)|rzadkość 1-5|opis dla modelu AI po angielsku (opcjonalnie)
+Fiat|126p|1973-2000|24|45|5|Fiat 126p small old Polish car
+Fiat|125p|1967-1991|75|20|5|Polski Fiat 125p old sedan
+FSO|Polonez|1978-2002|80|17|5|FSO Polonez old hatchback
+FSO|Warszawa|1951-1973|70|30|5|FSO Warszawa vintage car
+FSO|Syrena|1957-1983|40|32|5|FSO Syrena vintage car
+FSC|Żuk|1959-1998|70|30|5|FSC Zuk old Polish van
+Trabant|601|1964-1990|26|40|5|
+Wartburg|353|1966-1988|50|20|5|
+Łada|2107|1982-2012|75|16|5|Lada 2107 sedan
+Łada|Niva|1977-2024|80|19|4|Lada Niva off-road
+Fiat|Cinquecento|1991-1998|39|21|4|
+Fiat|Seicento|1998-2010|54|14|3|
+Fiat|Punto|1993-2018|65|14|2|
+Fiat|Panda|2003-2024|69|14|1|
+Fiat|500|2007-2024|69|13|2|Fiat 500 2010s city car
+Fiat|Tipo|2015-2024|100|11|1|Fiat Tipo 2016
+Fiat|Multipla|1998-2010|110|13|4|
+Fiat|Bravo|2007-2014|120|10|3|Fiat Bravo 2008
+Daewoo|Matiz|1998-2008|51|17|3|
+Daewoo|Lanos|1997-2008|86|12|3|
+Daewoo|Tico|1991-2001|41|17|5|
+Skoda|Fabia|1999-2025|75|14|1|
+Skoda|Octavia I|1996-2010|105|11|2|Skoda Octavia first generation 2000
+Skoda|Octavia II|2004-2013|105|11|1|Skoda Octavia second generation 2009
+Skoda|Octavia III|2013-2020|150|8.5|1|Skoda Octavia third generation 2016
+Skoda|Octavia IV|2020-2025|150|8.7|1|Skoda Octavia fourth generation 2021
+Skoda|Superb|2001-2025|150|9|1|
+Skoda|Rapid|2012-2019|95|11|1|Skoda Rapid 2014
+Skoda|Scala|2019-2025|115|10|1|
+Skoda|Kamiq|2019-2025|115|10|1|
+Skoda|Karoq|2017-2025|150|9|1|
+Skoda|Kodiaq|2016-2025|150|9.5|1|
+Skoda|Felicia|1994-2001|68|15|4|
+Skoda|Citigo|2011-2020|60|14|2|
+Skoda|Enyaq|2020-2025|204|8.5|3|Skoda Enyaq electric SUV
+Volkswagen|Garbus|1938-2003|44|24|5|Volkswagen Beetle classic
+Volkswagen|New Beetle|1997-2011|105|11|4|
+Volkswagen|Golf II|1983-1992|75|13|4|Volkswagen Golf Mk2
+Volkswagen|Golf III|1991-1999|75|14|3|Volkswagen Golf Mk3
+Volkswagen|Golf IV|1997-2006|100|12|2|Volkswagen Golf Mk4
+Volkswagen|Golf V|2003-2009|105|11|1|Volkswagen Golf Mk5
+Volkswagen|Golf VI|2008-2013|122|9.5|1|Volkswagen Golf Mk6
+Volkswagen|Golf VII|2012-2020|125|9.1|1|Volkswagen Golf Mk7
+Volkswagen|Golf VIII|2019-2025|150|8.5|1|Volkswagen Golf Mk8
+Volkswagen|Passat B5|1996-2005|130|10|2|
+Volkswagen|Passat B6|2005-2010|140|9.8|1|
+Volkswagen|Passat B8|2014-2023|150|8.7|1|
+Volkswagen|Polo|1994-2025|80|14|1|
+Volkswagen|Up!|2011-2023|60|14|2|Volkswagen up! city car
+Volkswagen|Tiguan|2007-2025|150|9.3|1|
+Volkswagen|T-Roc|2017-2025|150|8.4|1|
+Volkswagen|Touareg|2002-2025|230|7.8|2|
+Volkswagen|Touran|2003-2025|115|11.5|1|
+Volkswagen|Sharan|1995-2022|140|11|2|
+Volkswagen|Caddy|1995-2025|102|13|1|Volkswagen Caddy van
+Volkswagen|Transporter|1990-2025|140|14|1|Volkswagen Transporter T5 van
+Volkswagen|T1 Ogórek|1950-1967|44|37|5|Volkswagen Type 2 T1 classic bus
+Volkswagen|Scirocco|2008-2017|160|8|3|Volkswagen Scirocco 2010
+Volkswagen|Arteon|2017-2024|190|7.8|2|
+Volkswagen|ID.3|2020-2025|204|7.3|2|
+Volkswagen|ID.4|2020-2025|204|8.5|2|
+Audi|80|1986-1996|90|13|4|Audi 80 B4
+Audi|100|1982-1994|133|10|5|Audi 100 C4
+Audi|A3|1996-2025|150|8.5|1|
+Audi|A4 B5|1994-2001|125|10.5|2|
+Audi|A4 B7|2004-2008|140|9.7|1|
+Audi|A4 B8|2008-2015|143|9.2|1|
+Audi|A4 B9|2015-2024|150|8.9|1|
+Audi|A5|2007-2024|190|7.5|2|Audi A5 coupe
+Audi|A6 C6|2004-2011|180|8.8|1|
+Audi|A6 C7|2011-2018|190|8.2|1|
+Audi|A7|2010-2025|245|6.3|2|Audi A7 Sportback
+Audi|A8|1994-2025|286|5.9|2|
+Audi|TT|1998-2023|180|7.5|3|
+Audi|Q3|2011-2025|150|9.2|1|
+Audi|Q5|2008-2025|190|8|1|
+Audi|Q7|2005-2025|272|6.5|1|
+Audi|Q8|2018-2025|286|6.3|2|
+Audi|RS6|2002-2025|600|3.6|4|Audi RS6 Avant wide body
+Audi|R8|2006-2024|525|3.8|5|
+Audi|e-tron GT|2021-2025|476|4.1|4|
+BMW|Seria 3 E30|1982-1994|115|11|5|BMW 3 Series E30
+BMW|Seria 3 E36|1990-2000|140|9.5|4|BMW 3 Series E36
+BMW|Seria 3 E46|1997-2006|143|9.3|2|BMW 3 Series E46
+BMW|Seria 3 E90|2004-2013|163|8.5|1|BMW 3 Series E90
+BMW|Seria 3 F30|2011-2019|184|7.4|1|BMW 3 Series F30
+BMW|Seria 3 G20|2018-2025|184|7.1|1|BMW 3 Series G20
+BMW|Seria 1|2004-2025|143|8.8|1|BMW 1 Series hatchback
+BMW|Seria 4|2013-2025|184|7.5|2|BMW 4 Series coupe
+BMW|Seria 5 E34|1987-1996|150|10|5|BMW 5 Series E34
+BMW|Seria 5 E39|1995-2004|170|9|3|BMW 5 Series E39
+BMW|Seria 5 E60|2003-2010|177|8.4|1|BMW 5 Series E60
+BMW|Seria 5 F10|2010-2017|184|8.1|1|BMW 5 Series F10
+BMW|Seria 5 G30|2016-2023|190|7.5|1|BMW 5 Series G30
+BMW|Seria 7|1977-2025|265|6.1|2|BMW 7 Series luxury sedan
+BMW|M3|1986-2025|420|4.8|4|BMW M3 sports car
+BMW|M4|2014-2025|431|4.3|4|BMW M4 coupe
+BMW|Z3|1995-2002|118|10|5|
+BMW|Z4|2002-2025|192|7|4|
+BMW|X1|2009-2025|150|9.2|1|
+BMW|X3|2003-2025|190|8|1|
+BMW|X5|1999-2025|258|6.8|1|
+BMW|X6|2008-2025|258|6.7|2|
+BMW|i3|2013-2022|170|7.3|3|BMW i3 electric city car
+BMW|i8|2014-2020|362|4.4|5|
+Mercedes-Benz|W123|1976-1986|88|17|5|Mercedes-Benz W123 classic
+Mercedes-Benz|W124|1984-1997|136|11|4|
+Mercedes-Benz|190 W201|1982-1993|118|11|4|Mercedes-Benz 190E W201
+Mercedes-Benz|Klasa A|1997-2025|136|9|1|Mercedes-Benz A-Class
+Mercedes-Benz|Klasa C W203|2000-2007|143|10|2|Mercedes-Benz C-Class W203
+Mercedes-Benz|Klasa C W204|2007-2014|156|9|1|Mercedes-Benz C-Class W204
+Mercedes-Benz|Klasa C W205|2014-2021|170|7.7|1|Mercedes-Benz C-Class W205
+Mercedes-Benz|Klasa E W210|1995-2003|136|11|3|Mercedes-Benz E-Class W210 round headlights
+Mercedes-Benz|Klasa E W211|2002-2009|150|10|2|Mercedes-Benz E-Class W211
+Mercedes-Benz|Klasa E W213|2016-2023|194|7.3|1|Mercedes-Benz E-Class W213
+Mercedes-Benz|Klasa S|1972-2025|286|6|2|Mercedes-Benz S-Class
+Mercedes-Benz|CLA|2013-2025|136|9|1|
+Mercedes-Benz|CLS|2004-2023|224|7|3|
+Mercedes-Benz|Klasa G|1979-2025|286|8|4|Mercedes-Benz G-Class
+Mercedes-Benz|GLA|2013-2025|163|8.7|1|
+Mercedes-Benz|GLC|2015-2025|194|7.9|1|
+Mercedes-Benz|GLE|2015-2025|272|7|1|
+Mercedes-Benz|SLK|1996-2020|163|8.5|3|
+Mercedes-Benz|Vito|1996-2025|136|13|1|Mercedes-Benz Vito van
+Mercedes-Benz|Sprinter|1995-2025|143|15|1|Mercedes-Benz Sprinter van
+Mercedes-Benz|AMG GT|2014-2025|476|4|5|
+Opel|Corsa|1993-2025|75|14|1|
+Opel|Astra F|1991-2002|75|14|3|Opel Astra F 1995
+Opel|Astra G|1998-2009|84|13|2|Opel Astra G 2000
+Opel|Astra H|2004-2014|105|12|1|Opel Astra H 2006
+Opel|Astra J|2009-2015|120|11|1|Opel Astra J 2011
+Opel|Astra K|2015-2021|125|8.8|1|Opel Astra K 2017
+Opel|Vectra|1988-2008|122|11|2|
+Opel|Insignia|2008-2022|140|10|1|
+Opel|Zafira|1999-2019|120|12|1|
+Opel|Meriva|2003-2017|100|13|1|
+Opel|Mokka|2012-2025|130|9.5|1|
+Opel|Omega|1986-2003|136|10.5|4|
+Opel|Tigra|1994-2009|90|12|4|
+Opel|Vivaro|2001-2025|115|15|1|Opel Vivaro van
+Ford|Fiesta|1976-2023|82|13|1|
+Ford|Focus I|1998-2004|100|11.5|2|Ford Focus Mk1 2000
+Ford|Focus II|2004-2011|109|11|1|Ford Focus Mk2 2008
+Ford|Focus III|2011-2018|125|10.5|1|Ford Focus Mk3 2014
+Ford|Focus IV|2018-2025|125|10|1|Ford Focus Mk4 2020
+Ford|Mondeo|1993-2022|140|10|1|
+Ford|Ka|1996-2016|60|15|3|Ford Ka 2000
+Ford|Kuga|2008-2025|150|9.7|1|
+Ford|Puma|2019-2025|125|9.8|1|Ford Puma crossover 2020
+Ford|S-Max|2006-2023|150|10.5|1|
+Ford|Mustang|2015-2025|450|4.5|4|Ford Mustang 2016
+Ford|Mustang klasyczny|1964-1973|200|9|5|Ford Mustang 1967 classic
+Ford|Transit|1965-2025|125|15|1|Ford Transit van
+Ford|Ranger|1998-2025|170|10|2|Ford Ranger pickup truck
+Renault|Clio|1990-2025|90|12|1|
+Renault|Megane II|2002-2009|113|11|1|Renault Megane second generation 2005
+Renault|Megane III|2008-2016|110|11.5|1|Renault Megane third generation 2011
+Renault|Megane IV|2016-2024|130|10|1|Renault Megane fourth generation 2018
+Renault|Laguna|1993-2015|130|10|2|
+Renault|Scenic|1996-2025|110|12|1|
+Renault|Captur|2013-2025|90|12|1|
+Renault|Kadjar|2015-2022|130|10.5|1|
+Renault|Twingo|1993-2024|60|14|2|
+Renault|Kangoo|1997-2025|85|15|1|Renault Kangoo van
+Renault|Trafic|1980-2025|120|14|1|Renault Trafic van
+Renault|Master|1980-2025|130|17|1|Renault Master van
+Dacia|Logan|2004-2025|75|14.5|1|
+Dacia|Sandero|2007-2025|90|12|1|
+Dacia|Duster|2010-2025|115|11.5|1|
+Peugeot|206|1998-2012|75|13|2|
+Peugeot|207|2006-2014|95|12|1|
+Peugeot|208|2012-2025|100|10|1|
+Peugeot|307|2001-2009|109|12|1|
+Peugeot|308|2007-2025|120|10.5|1|
+Peugeot|406|1995-2005|110|12|4|
+Peugeot|407|2004-2011|136|10|3|
+Peugeot|508|2010-2025|150|9|1|
+Peugeot|2008|2013-2025|110|10.5|1|Peugeot 2008 crossover
+Peugeot|3008|2008-2025|130|10|1|Peugeot 3008 SUV
+Peugeot|Partner|1996-2025|90|14|1|Peugeot Partner van
+Citroen|C1|2005-2021|68|14|2|
+Citroen|C3|2002-2025|82|13|1|
+Citroen|C4|2004-2025|110|11|1|
+Citroen|C4 Picasso|2006-2018|112|12|1|
+Citroen|C5|2001-2017|140|10|2|
+Citroen|Xsara Picasso|1999-2012|95|13.5|2|
+Citroen|Berlingo|1996-2025|90|14|1|
+Citroen|2CV|1948-1990|29|33|5|
+Citroen|C3 Aircross|2017-2025|110|11|2|
+Seat|Ibiza|1984-2025|85|12|1|
+Seat|Leon I|1999-2005|105|11|2|Seat Leon first generation 2002
+Seat|Leon II|2005-2012|105|11|1|Seat Leon second generation 2008
+Seat|Leon III|2012-2020|125|9|1|Seat Leon third generation 2015
+Seat|Toledo|1991-2019|105|11|2|
+Seat|Altea|2004-2015|105|11.5|2|
+Seat|Ateca|2016-2025|150|8.5|1|
+Seat|Arona|2017-2025|95|11|1|
+Cupra|Formentor|2020-2025|190|7|2|
+Toyota|Yaris|1999-2025|87|12|1|
+Toyota|Aygo|2005-2021|68|14|1|
+Toyota|Corolla|1966-2025|122|10.5|1|Toyota Corolla 2020
+Toyota|Auris|2006-2018|132|10|1|
+Toyota|Avensis|1997-2018|147|9.5|1|
+Toyota|C-HR|2016-2025|122|11|1|
+Toyota|RAV4|1994-2025|218|8.4|1|
+Toyota|Prius|1997-2025|122|10.6|2|
+Toyota|Land Cruiser|1951-2025|177|11|3|
+Toyota|Camry|1982-2025|218|8.3|2|Toyota Camry 2020
+Toyota|Celica|1970-2006|143|8.7|5|
+Toyota|GT86|2012-2021|200|7.6|4|
+Toyota|Supra|1978-2025|340|4.3|5|Toyota Supra
+Toyota|Hilux|1968-2025|150|13|2|Toyota Hilux pickup truck
+Toyota|Proace|2013-2025|120|13|1|Toyota Proace van
+Honda|Civic VIII|2005-2012|140|8.9|1|Honda Civic hatchback 2007 eighth generation
+Honda|Civic X|2015-2022|182|8.2|1|Honda Civic 2018 tenth generation
+Honda|Civic Type R|1997-2025|320|5.8|4|
+Honda|Accord|1976-2023|155|9.3|2|
+Honda|CR-V|1995-2025|155|10|1|
+Honda|HR-V|1998-2025|130|10.5|2|
+Honda|Jazz|2001-2025|99|11.5|1|
+Honda|S2000|1999-2009|240|6.2|5|
+Mazda|2|2002-2025|90|10|1|Mazda 2 hatchback
+Mazda|3|2003-2025|120|9.5|1|Mazda 3
+Mazda|6|2002-2024|165|9|1|Mazda 6
+Mazda|CX-3|2015-2022|121|9|1|
+Mazda|CX-30|2019-2025|150|9|1|
+Mazda|CX-5|2011-2025|165|9.5|1|
+Mazda|MX-5|1989-2025|132|8.3|4|Mazda MX-5 Miata roadster
+Mazda|RX-8|2003-2012|231|6.4|4|
+Nissan|Micra|1982-2024|80|13|1|
+Nissan|Almera|1995-2006|114|11|2|
+Nissan|Primera|1990-2007|116|11|3|
+Nissan|Juke|2010-2025|114|10.5|1|
+Nissan|Qashqai|2006-2025|140|10|1|
+Nissan|X-Trail|2000-2025|150|10|1|
+Nissan|Leaf|2010-2025|150|7.9|2|
+Nissan|350Z|2002-2009|280|5.9|4|
+Nissan|GT-R|2007-2025|550|2.9|5|
+Mitsubishi|Lancer|1973-2017|117|11|2|Mitsubishi Lancer sedan 2009
+Mitsubishi|Lancer Evo|1992-2016|280|5|5|Mitsubishi Lancer Evolution
+Mitsubishi|Outlander|2001-2025|150|11|1|
+Mitsubishi|ASX|2010-2025|117|11.5|1|
+Mitsubishi|Pajero|1982-2021|170|11|3|
+Mitsubishi|Space Star|1998-2025|80|13|2|Mitsubishi Space Star Mirage
+Subaru|Impreza|1992-2025|150|9.8|3|
+Subaru|Impreza WRX STI|1994-2021|300|5.2|4|Subaru Impreza WRX STI
+Subaru|Forester|1997-2025|150|10.5|2|
+Subaru|Outback|1994-2025|175|10|2|
+Suzuki|Swift|1983-2025|94|12|1|
+Suzuki|Vitara|1988-2025|129|9.5|1|
+Suzuki|SX4|2006-2021|120|11|2|
+Suzuki|Jimny|1970-2025|102|12|3|
+Suzuki|Ignis|2000-2025|90|12|2|
+Hyundai|i10|2007-2025|67|15|1|
+Hyundai|i20|2008-2025|100|10.5|1|
+Hyundai|i30|2007-2025|120|10.5|1|
+Hyundai|Tucson|2004-2025|150|9.8|1|
+Hyundai|Kona|2017-2025|120|11|1|
+Hyundai|Santa Fe|2000-2025|197|9.5|2|
+Hyundai|Ioniq 5|2021-2025|229|7.3|3|
+Kia|Picanto|2004-2025|67|14|1|
+Kia|Rio|2000-2023|84|13|1|
+Kia|Ceed|2006-2025|120|10.5|1|
+Kia|ProCeed|2008-2025|140|9|2|Kia ProCeed shooting brake
+Kia|Sportage|1993-2025|150|10|1|
+Kia|Stonic|2017-2025|100|11|1|
+Kia|Sorento|2002-2025|200|9.5|2|
+Kia|Stinger|2017-2023|370|4.9|4|
+Kia|EV6|2021-2025|229|7.3|3|
+Volvo|240|1974-1993|115|12|5|Volvo 240 classic
+Volvo|850|1991-1997|144|10|5|
+Volvo|S40|1995-2012|125|10.5|2|
+Volvo|V40|1995-2019|120|10.5|1|Volvo V40 2014
+Volvo|V50|2004-2012|136|9.8|1|
+Volvo|S60|2000-2025|163|9|1|
+Volvo|V60|2010-2025|163|9|1|
+Volvo|V70|1996-2016|163|9.5|2|
+Volvo|XC40|2017-2025|163|8.6|1|
+Volvo|XC60|2008-2025|190|8.4|1|
+Volvo|XC90|2002-2025|235|7.8|1|
+Mini|Cooper|2001-2025|136|8|1|Mini Cooper hatch 2015
+Mini|Countryman|2010-2025|136|9.6|2|
+Mini|Classic|1959-2000|40|20|5|classic Mini 1970s
+Smart|Fortwo|1998-2024|71|14|2|
+Alfa Romeo|147|2000-2010|120|10|3|
+Alfa Romeo|156|1997-2007|140|9.5|3|
+Alfa Romeo|159|2005-2011|150|9.4|2|
+Alfa Romeo|Giulietta|2010-2020|120|9.4|2|Alfa Romeo Giulietta 2012
+Alfa Romeo|Giulia|2016-2025|200|6.6|3|Alfa Romeo Giulia 2017
+Alfa Romeo|Stelvio|2017-2025|200|7.2|3|
+Alfa Romeo|MiTo|2008-2018|95|12|3|
+Lancia|Ypsilon|1995-2025|69|14.5|3|
+Lancia|Delta Integrale|1987-1994|210|5.7|5|
+Saab|9-3|1998-2014|150|9.5|4|
+Saab|9-5|1997-2012|170|9|4|
+Jeep|Wrangler|1986-2025|200|9|3|
+Jeep|Grand Cherokee|1992-2025|250|8|2|
+Jeep|Compass|2006-2025|140|10|1|
+Jeep|Renegade|2014-2025|140|10.9|1|
+Land Rover|Defender|1983-2016|122|15|4|Land Rover Defender classic
+Land Rover|Defender 2020|2020-2025|240|9|3|Land Rover Defender 2021
+Land Rover|Discovery|1989-2025|240|8.5|3|
+Land Rover|Freelander|1997-2014|150|11|2|
+Land Rover|Range Rover|1970-2025|340|6.5|3|
+Land Rover|Range Rover Evoque|2011-2025|180|9|2|
+Land Rover|Range Rover Sport|2005-2025|306|7|2|
+Jaguar|XF|2007-2024|180|8.3|3|
+Jaguar|F-Type|2013-2024|340|5.3|5|
+Jaguar|F-Pace|2016-2025|180|8.7|3|
+Porsche|911|1964-2025|385|4.2|4|Porsche 911
+Porsche|Boxster|1996-2025|265|5.7|4|
+Porsche|Cayman|2005-2025|275|5.6|4|
+Porsche|Cayenne|2002-2025|340|6|2|
+Porsche|Macan|2014-2025|265|6.4|2|
+Porsche|Panamera|2009-2025|330|5.6|3|
+Porsche|Taycan|2019-2025|435|4.8|4|
+Tesla|Model 3|2017-2025|283|5.8|2|
+Tesla|Model Y|2020-2025|299|5.9|2|
+Tesla|Model S|2012-2025|422|4.2|3|
+Tesla|Model X|2015-2025|422|4.9|4|
+Lexus|IS|1998-2025|223|8.3|2|
+Lexus|RX|1998-2025|313|7.7|2|
+Lexus|NX|2014-2025|197|9.1|1|
+Lexus|UX|2018-2025|184|8.5|1|
+Lexus|CT 200h|2010-2020|136|10.3|2|
+Infiniti|Q30|2015-2019|122|9.4|3|
+Infiniti|QX70 / FX|2003-2017|238|8.3|3|Infiniti FX QX70
+Chevrolet|Aveo|2002-2015|84|13|2|
+Chevrolet|Cruze|2008-2016|124|11.5|2|
+Chevrolet|Spark|2005-2018|68|15|2|
+Chevrolet|Captiva|2006-2018|150|10.5|2|
+Chevrolet|Camaro|1966-2024|432|5.2|5|
+Chevrolet|Corvette|1953-2025|466|4|5|
+Dodge|Challenger|2008-2023|375|5.5|5|
+Dodge|Charger|2006-2023|370|5.5|4|Dodge Charger sedan
+Dodge|RAM 1500|1994-2025|395|6.8|3|Ram 1500 pickup truck
+Dodge|Viper|1991-2017|500|3.9|5|
+Chrysler|300C|2004-2023|218|8.5|3|
+Chrysler|PT Cruiser|2000-2010|141|10|4|
+Chrysler|Voyager|1983-2016|150|12|3|Chrysler Voyager minivan
+MG|ZS|2017-2025|106|11|1|MG ZS SUV
+MG|HS|2018-2025|162|9.6|1|MG HS SUV
+Omoda|5|2022-2025|147|9.5|2|Omoda 5 SUV
+BYD|Seal|2022-2025|313|5.9|3|
+Iveco|Daily|1978-2025|136|18|1|Iveco Daily van
+Ferrari|458 / 488|2009-2019|600|3.2|5|Ferrari 488
+Ferrari|F430|2004-2009|490|4|5|
+Lamborghini|Huracan|2014-2024|610|3.2|5|
+Lamborghini|Urus|2018-2025|650|3.6|5|
+Lamborghini|Aventador|2011-2022|700|2.9|5|
+Maserati|Ghibli|2013-2023|350|5.5|4|Maserati Ghibli 2015
+Maserati|Levante|2016-2024|350|6|4|
+Aston Martin|DB11 / Vantage|2016-2025|510|3.8|5|Aston Martin DB11
+Bentley|Continental GT|2003-2025|550|4.5|5|
+Rolls-Royce|Ghost|2009-2025|570|4.8|5|
+McLaren|720S|2017-2023|720|2.9|5|
