@@ -4,11 +4,13 @@ const RAR = ['', 'Pospolite', 'Niezbyt częste', 'Rzadkie', 'Epickie', 'Legendar
 const col = r => `--c:var(--r${r})`;
 
 /* ---------- lista aut ---------- */
-const CARS = (await (await fetch('auta.txt')).text()).split('\n').map(l => l.trim()).filter(l => l && l[0] !== '#').map(l => {
+const parse = l => {
   const [mk, md, yr, hp, acc, r, en] = l.split('|').map(x => x.trim());
   return { key: mk + '|' + md, mk, md, yr, hp, acc, r: Math.min(5, Math.max(1, +r || 1)), en: (en || `${mk} ${md}`).replace(/Ł/g, 'L') };
-});
-const byKey = new Map(CARS.map(c => [c.key, c]));
+};
+const LINES = (await (await fetch('auta.txt')).text()).split('\n').map(l => l.trim()).filter(l => l && l[0] !== '#');
+const CARS = LINES.filter(l => l[0] !== '-').map(parse), OLD = LINES.filter(l => l[0] === '-').map(l => parse(l.slice(1)));
+const byKey = new Map([...OLD, ...CARS].map(c => [c.key, c])); // OLD: ogólne wpisy z pierwszej wersji, zastąpione generacjami
 const info = k => byKey.get(k) || { key: k, mk: k.split('|')[0], md: k.split('|')[1] || '', yr: '', hp: '', acc: '', r: 3 };
 
 /* ---------- baza w telefonie ---------- */
@@ -136,7 +138,7 @@ sheet.onclose = () => { sheet.innerHTML = ''; endPhoto(); };
 sheet.onclick = e => { if (e.target === sheet || e.target.closest('[data-x]')) sheet.close(); };
 const show = h => { sheet.innerHTML = h; if (!sheet.open) sheet.showModal(); sheet.focus(); sheet.scrollTop = 0; };
 const head = c => `<span class="tag" style="${col(c.r)}">${RAR[c.r]}</span><div class="mk">${esc(c.mk)}</div><h3>${esc(c.md)}</h3>
-  ${c.yr ? `<div class="stats"><div><b>${esc(c.yr.replace('-', '–'))}</b><span>roczniki</span></div><div><b>${esc(c.hp)} KM</b><span>typowo</span></div><div><b>${esc(c.acc.replace('.', ','))} s</b><span>0–100, typowo</span></div></div>` : ''}`;
+  ${c.yr ? `<div class="stats"><div><b>${esc(c.yr.replace('-', '–'))}</b><span>roczniki</span></div><div><b>${esc(c.hp)} KM</b><span>typowo</span></div><div><b>${+c.acc ? esc(c.acc.replace('.', ',')) + ' s' : 'brak'}</b><span>0–100, typowo</span></div></div>` : ''}`;
 function blurTap(img, save) { // dotknięcie zdjęcia pikselizuje miejsce (np. tablicę)
   img.onclick = e => {
     const b = img.getBoundingClientRect(), W = img.naturalWidth, H = img.naturalHeight, k = Math.max(b.width / W, b.height / H);

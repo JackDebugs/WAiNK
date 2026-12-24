@@ -19,7 +19,7 @@ async function load(cls, id, label, warm = async () => {}) {
   try { const m = await cls.from_pretrained(id, opt); await warm(m); return m; } // próbny przebieg wykrywa karty, które się wykładają
   catch (e) { if (OPT.device === 'wasm') throw e; console.warn('WebGPU nie działa, przechodzę na procesor', e); OPT = { device: 'wasm', dtype: 'fp32' }; return cls.from_pretrained(id, { ...opt, ...OPT }); }
 }
-let det, vision, emb = [];
+let det, vision, emb = [], center = null, textCenter = null, scale = 100;
 
 /* --- pamięć podręczna opisów aut (IndexedDB) --- */
 const db = new Promise((res, rej) => {
@@ -45,12 +45,13 @@ async function init(prompts) {
   vision = await load(CLIPVisionModelWithProjection, CLIP, 'Pobieram rozpoznawanie modeli', m => m({ pixel_values: blank(CLIP_SIZE) }));
   postMessage({ type: 'detector' });
   const key = p => CLIP + '|' + p;
-  emb = await Promise.all(prompts.map(p => idb('readonly', s => s.get(key(p)))));
-  // słownik policzony wcześniej na komputerze (slownik.json) oszczędza telefonowi pobierania dużego modelu
-  try {
-    const r = await fetch('slownik.json'), j = r.ok ? await r.json() : null;
-    if (j?.model === CLIP) prompts.forEach((p, i) => { if (!emb[i] && j.auta[p]) emb[i] = unit(new Int8Array(Uint8Array.from(atob(j.auta[p]), c => c.charCodeAt(0)).buffer)); });
-  } catch {}
+  // slownik.json: wektory aut wyuczone na nazwach i publicznych zdjęciach. Ma pierwszeństwo przed pamięcią przeglądarki.
+  let dict = null; const f32 = b => new Float32Array(Uint8Array.from(atob(b), c => c.charCodeAt(0)).buffer);
+  try { const r = await fetch('slownik.json'); if (r.ok) { const j = await r.json(); if (j.model === CLIP) dict = j; } } catch {}
+  if (dict?.srodek) { center = f32(dict.srodek); textCenter = f32(dict.srodekTekstu); scale = dict.skala; }
+  emb = prompts.map(p => dict?.auta[p] ? unit(new Int8Array(Uint8Array.from(atob(dict.auta[p]), c => c.charCodeAt(0)).buffer)) : null);
+  const fromText = t => textCenter ? unit(t.map((x, i) => x - textCenter[i])) : t; // auta dopisane ręcznie, bez zdjęć
+  await Promise.all(prompts.map(async (p, i) => { if (!emb[i]) { const t = await idb('readonly', s => s.get(key(p))); if (t) emb[i] = fromText(t); } }));
   const todo = prompts.map((p, i) => i).filter(i => !emb[i]);
   if (todo.length) {
     const tok = await AutoTokenizer.from_pretrained(CLIP);
@@ -61,15 +62,16 @@ async function init(prompts) {
       const { text_embeds } = await tm(tok(ids.map(i => `a photo of a ${prompts[i]}.`), { padding: 'max_length', truncation: true }));
       const n = text_embeds.dims[1];
       for (let j = 0; j < ids.length; j++) {
-        emb[ids[j]] = unit(text_embeds.data.slice(j * n, j * n + n));
-        await idb('readwrite', s => s.put(emb[ids[j]], key(prompts[ids[j]])));
+        const t = unit(text_embeds.data.slice(j * n, j * n + n));
+        await idb('readwrite', s => s.put(t, key(prompts[ids[j]])));
+        emb[ids[j]] = fromText(t);
       }
     }
     await tm.dispose();
     try { const c = await caches.open('transformers-cache'); for (const k of await c.keys()) if (/text_model/.test(k.url)) await c.delete(k); } catch {} // już niepotrzebny
     if (['localhost', '127.0.0.1'].includes(location.hostname)) { // zapis słownika do folderu aplikacji, na tym samym komputerze
-      const auta = {}; prompts.forEach((p, i) => { const m = Math.max(...emb[i].map(Math.abs)); auta[p] = btoa(String.fromCharCode(...new Uint8Array(Int8Array.from(emb[i], x => Math.round(x / m * 127)).buffer))); });
-      await fetch('slownik.json', { method: 'PUT', body: JSON.stringify({ model: CLIP, auta }) }).catch(() => {});
+      const auta = { ...dict?.auta }; prompts.forEach((p, i) => { const m = Math.max(...emb[i].map(Math.abs)); auta[p] = btoa(String.fromCharCode(...new Uint8Array(Int8Array.from(emb[i], x => Math.round(x / m * 127)).buffer))); });
+      await fetch('slownik.json', { method: 'PUT', body: JSON.stringify({ ...dict, model: CLIP, auta }) }).catch(() => {});
     }
   }
   postMessage({ type: 'ready' });
@@ -88,10 +90,10 @@ async function detect(px) {
 }
 async function identify(px) { // px: dwa ujęcia auta jedno po drugim (całe i zbliżenie środka), wynik to ich średnia
   const n = CLIP_SIZE * CLIP_SIZE * 4, see = async p => unit((await vision({ pixel_values: toTensor(p, CLIP_SIZE) })).image_embeds.data);
-  const a = await see(px.subarray(0, n)), b = await see(px.subarray(n)), v = unit(a.map((x, i) => x + b[i]));
+  const a = await see(px.subarray(0, n)), b = await see(px.subarray(n)), w = unit(a.map((x, i) => x + b[i])), v = center ? w.map((x, i) => x - center[i]) : w;
   const sims = emb.map((e, i) => { let s = 0; for (let j = 0; j < v.length; j++) s += e[j] * v[j]; return [i, s]; }).sort((a, b) => b[1] - a[1]);
-  const m = sims[0][1]; let z = 0; for (const [, s] of sims) z += Math.exp((s - m) * 100);
-  return sims.slice(0, 6).map(([i, s]) => ({ i, p: Math.exp((s - m) * 100) / z }));
+  const m = sims[0][1]; let z = 0; for (const [, s] of sims) z += Math.exp((s - m) * scale);
+  return sims.slice(0, 6).map(([i, s]) => ({ i, p: Math.exp((s - m) * scale) / z }));
 }
 let chain = Promise.resolve();
 onmessage = ({ data }) => { chain = chain.then(async () => {
